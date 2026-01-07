@@ -5,12 +5,138 @@ pubDate: 'Jul 22 2022'
 heroImage: '../../assets/blog-placeholder-2.jpg'
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Vitae ultricies leo integer malesuada nunc vel risus commodo viverra. Adipiscing enim eu turpis egestas pretium. Euismod elementum nisi quis eleifend quam adipiscing. In hac habitasse platea dictumst vestibulum. Sagittis purus sit amet volutpat. Netus et malesuada fames ac turpis egestas. Eget magna fermentum iaculis eu non diam phasellus vestibulum lorem. Varius sit amet mattis vulputate enim. Habitasse platea dictumst quisque sagittis. Integer quis auctor elit sed vulputate mi. Dictumst quisque sagittis purus sit amet.
+<div class="shiva">
+Шива говорит: Весь этот мир - не существует,
+это всего лишь мое воображение,
+Шакти говорит: да, но учти,
+это воображение моего господина
+будет тебя контролировать триллионы жизней,
+пока ты не познаешь меня - единовластную хозяйку
+и владычицу его воображения.
 
-Morbi tristique senectus et netus. Id semper risus in hendrerit gravida rutrum quisque non tellus. Habitasse platea dictumst quisque sagittis purus sit amet. Tellus molestie nunc non blandit massa. Cursus vitae congue mauris rhoncus. Accumsan tortor posuere ac ut. Fringilla urna porttitor rhoncus dolor. Elit ullamcorper dignissim cras tincidunt lobortis. In cursus turpis massa tincidunt dui ut ornare lectus. Integer feugiat scelerisque varius morbi enim nunc. Bibendum neque egestas congue quisque egestas diam. Cras ornare arcu dui vivamus arcu felis bibendum. Dignissim suspendisse in est ante in nibh mauris. Sed tempus urna et pharetra pharetra massa massa ultricies mi.
+Шива говорит нам: Ты - это Я,
+Шакти говорит: Ну мы это еще проверим,
+сможешь ли ты так же творить,
+поддерживать и разрушать мир,
+как мой господин.
 
-Mollis nunc sed id semper risus in. Convallis a cras semper auctor neque. Diam sit amet nisl suscipit. Lacus viverra vitae congue eu consequat ac felis donec. Egestas integer eget aliquet nibh praesent tristique magna sit amet. Eget magna fermentum iaculis eu non diam. In vitae turpis massa sed elementum. Tristique et egestas quis ipsum suspendisse ultrices. Eget lorem dolor sed viverra ipsum. Vel turpis nunc eget lorem dolor sed viverra. Posuere ac ut consequat semper viverra nam. Laoreet suspendisse interdum consectetur libero id faucibus. Diam phasellus vestibulum lorem sed risus ultricies tristique. Rhoncus dolor purus non enim praesent elementum facilisis. Ultrices tincidunt arcu non sodales neque. Tempus egestas sed sed risus pretium quam vulputate. Viverra suspendisse potenti nullam ac tortor vitae purus faucibus ornare. Fringilla urna porttitor rhoncus dolor purus non. Amet dictum sit amet justo donec enim.
+Шива говорит: Ты - вечен, как и Я,
+Шакти говорит: Пока ты не стал как мой владыка,
+ты вечен настолько, насколько я это позволю.
 
-Mattis ullamcorper velit sed ullamcorper morbi tincidunt. Tortor posuere ac ut consequat semper viverra. Tellus mauris a diam maecenas sed enim ut sem viverra. Venenatis urna cursus eget nunc scelerisque viverra mauris in. Arcu ac tortor dignissim convallis aenean et tortor at. Curabitur gravida arcu ac tortor dignissim convallis aenean et tortor. Egestas tellus rutrum tellus pellentesque eu. Fusce ut placerat orci nulla pellentesque dignissim enim sit amet. Ut enim blandit volutpat maecenas volutpat blandit aliquam etiam. Id donec ultrices tincidunt arcu. Id cursus metus aliquam eleifend mi.
+Шива говорит: Ты - вечен и бесконечен, как и Я, мы - Одно,
+Шакти говорит: Лишь мой владыка вечен и бесконечен,
+а ты, пока не слился с ним - всего лишь его малая часть,
+поэтому знай свое место в моей вселенной.
 
-Tempus quam pellentesque nec nam aliquam sem. Risus at ultrices mi tempus imperdiet. Id porta nibh venenatis cras sed felis eget velit. Ipsum a arcu cursus vitae. Facilisis magna etiam tempor orci eu lobortis elementum. Tincidunt dui ut ornare lectus sit. Quisque non tellus orci ac. Blandit libero volutpat sed cras. Nec tincidunt praesent semper feugiat nibh sed pulvinar proin gravida. Egestas integer eget aliquet nibh praesent tristique magna.
+Шива говорит: Весь этот мир - моя иллюзия,
+Шакти говорит: Пока ты не Шива,
+Я - твоя единственная реальность,
+целиком контролирующая тебя.
+
+Шива говорит: Во мне нет разделений,
+нет связанности, нет освобождения,
+нет Пути, нет Плода, нет даже Путника,
+нет метода, нет имени, нет формы,
+Шакти говорит: Ничего, не переживай,
+я позабочусь,
+чтобы все это появилось.
+
+Шива говорит: Весь этот мир - моя игра,
+Шакти говорит: Пока ты не свободен от двойственности
+и ограничений - канчук, ты будешь играть
+по моим правилам - закону кармы.
+
+Шива говорит: Познай мой покой,
+мою глубину и отрешенность,
+Шакти говорит: Познай мое движение,
+мою игру, силу моей привязанности к Шиве
+и моего блаженства.
+
+Шива говорит: Я - Абсолют, ты - тоже, мы - Одно,
+Шакти говорит: Пока ты не сможешь проявлять
+это творение как мой господин и управлять им,
+я никогда не поверю в это
+и буду испытывать тебя,
+всегда указывая тебе твое место.
+
+Шива говорит: Смотри на все, как на иллюзию,
+Шакти говорит: Но не забывай,
+что у этой иллюзии есть сила как связывать,
+так и благословлять тебя.
+
+Шива говорит: Не давай эмоциям,
+мыслям, действиям
+околдовать тебя, отдели себя от них,
+Шакти говорит: О мое дитя, отделив себя от этого и созерцая
+моего господина как Пустоту,
+позволь спонтанно играть
+эмоциям, мыслям и действиям,
+как мой господин играет со мной.
+
+**Шива говорит:** Я - вне слов, теорий, философий,
+писаний, храмов, ритуалов, изображений богов,
+
+**Шакти говорит:** Не беспокойся, мое дитя,
+Я все это создам для тебя,
+чтобы помочь
+тебе придти к моему Владыке.
+
+Шива говорит: Я вижу весь мир как себя,
+Я - есть Одно,
+Во мне нет ступеней пробуждения,
+стадий Освобождения,
+Я - единая чистая, целая реальность, Один без другого,
+
+Шакти говорит: Не беспокойся, пока есть Я,
+будут и ступени пробуждения, и стадии Освобождения,
+будут различия между богами, сиддхами,
+святыми и разными существами.
+
+Шива говорит: Я - не сотворенный,
+я - вне усилий,
+невозможно создать меня методами
+веданты, йоги, тантры
+или чего либо еще,
+никакой метод не может достичь меня,
+Шакти говорит: Поверь мне, уж я-то хорошо знаю,
+как приблизиться к моему господину,
+вот тебе мириады методов, неустанно
+и с верой практикуй их,
+и постигнешь Его.
+
+Шива говорит:
+Довольно мирских желаний, хватит,
+остановись, медитируй,
+чтобы постичь меня и стать
+свободным во Мне, стать Мною.
+Шакти говорит:
+О мое глупое дитя,
+не воспринимай так буквально
+слова моего супруга,
+такого далекого от твоей жизни,
+пока ты достойно не пройдешь
+мои испытания желаниями,
+и не превзойдешь их,
+даже не думай приближаться
+к моему владыке,
+ведь его запредельный дух
+пустоты испепелит тебя,
+оставив ни с чем,
+поверь мне, уж я-то знаю, о чем говорю.
+
+Шива говорит: Созерцая меня,
+отдели себя от этого проявления,
+будь отрешенным и наблюдай его как игру иллюзии,
+Шакти говорит: Созерцая моего господина,
+войди в это проявление,
+Освободившись от моей иллюзии,
+будь во всеприятии,
+и наслаждайся вечным,
+пустотным блаженством моей игры,
+если сможешь...
+
+📖Шри Гуру Свами Вишнудевананда Гири
+Из сборника устных наставлений "Песни Пробужденного"
+
+</div>
