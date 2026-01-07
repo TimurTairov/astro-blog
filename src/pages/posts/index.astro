@@ -1,0 +1,20 @@
+---
+import AboutHeroImage from '../assets/blog-placeholder-about.jpg';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BlogPost from '../../components/BlogPost.astro';
+const allPosts = Object.values(import.meta.glob('./*.md', { eager: true }));
+const pageTitle = "Посты";
+---
+
+
+<BaseLayout pageTitle={pageTitle}>
+<ul class="centr">
+    {allPosts.map((post: any) =><BlogPost url={post.url} title={post.frontmatter.title} />)}
+</ul>
+</BaseLayout>
+
+<style>
+  ul .centr {
+    text-decoration: none;
+  }
+</style>
